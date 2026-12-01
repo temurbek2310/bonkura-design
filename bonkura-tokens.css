@@ -17,6 +17,8 @@
   --bonkura-shadow-small: 2px 2px 0 var(--bonkura-shadow);
   --bonkura-shadow-card: 5px 5px 0 var(--bonkura-shadow);
   --bonkura-shadow-large: 8px 8px 0 var(--bonkura-shadow);
+  --bonkura-paper-wash: linear-gradient(135deg, rgba(255, 249, 242, .84), rgba(232, 222, 210, .42));
+  --bonkura-paper-grain: radial-gradient(rgba(36, 54, 44, .055) .55px, transparent .55px);
   --bonkura-font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --bonkura-font-display: "DM Serif Display", ui-serif, Georgia, serif;
   --bonkura-font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -24,6 +26,9 @@
 }
 
 .bonkura-decoration { position: absolute; z-index: 0; pointer-events: none; user-select: none; }
+.bonkura-paper-surface { background: var(--bonkura-paper-wash), var(--bonkura-paper-grain); background-size: auto, 7px 7px; }
+.bonkura-content-layer { position: relative; z-index: 1; }
+.bonkura-focus:focus-visible { outline: 3px solid var(--bonkura-sakura); outline-offset: 4px; }
 .bonkura-decoration-corner { top: -3rem; right: -2rem; width: min(30rem, 40vw); opacity: .76; transform: rotate(6deg); }
 .bonkura-decoration-left { bottom: 1rem; left: -4rem; width: min(20rem, 32vw); opacity: .38; transform: rotate(-12deg); }
 .bonkura-decoration-bloom { right: 12%; bottom: 8%; width: min(9rem, 14vw); opacity: .42; transform: rotate(15deg); }
@@ -31,4 +36,8 @@
 @media (max-width: 767px) {
   .bonkura-decoration-left, .bonkura-decoration-bloom { display: none; }
   .bonkura-decoration-corner { top: 0; right: -5rem; width: 19rem; opacity: .5; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
