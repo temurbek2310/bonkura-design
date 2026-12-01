@@ -1,0 +1,26 @@
+{
+  "name": "Bonkura Botanical System",
+  "source": "bonsai.jpg + sakura.jpg",
+  "referenceInfluence": "Warm editorial botanical UI; reference-only inspiration from flora-design",
+  "color": {
+    "canvas": { "value": "#F3EEE6", "type": "color", "role": "warm cream canvas" },
+    "surface": { "value": "#FFF9F2", "type": "color", "role": "paper surfaces" },
+    "surfaceDeep": { "value": "#E8DED2", "type": "color", "role": "secondary surface" },
+    "ink": { "value": "#24362C", "type": "color", "role": "primary ink and outline" },
+    "forest": { "value": "#3F5F45", "type": "color", "role": "bonsai leaf anchor" },
+    "moss": { "value": "#71815D", "type": "color", "role": "soft botanical support" },
+    "sakura": { "value": "#D9849C", "type": "color", "role": "blossom accent" },
+    "blush": { "value": "#F1C5D0", "type": "color", "role": "blossom highlight" },
+    "earth": { "value": "#8A674C", "type": "color", "role": "trunk and ceramic warmth" },
+    "shadow": { "value": "#314539", "type": "color", "role": "offset shadow" },
+    "photoLight": { "value": "#E4E4E4", "type": "color", "role": "source photo neutral light" },
+    "photoNeedle": { "value": "#3C3C24", "type": "color", "role": "source photo deep needle" },
+    "photoBloom": { "value": "#CC9CB4", "type": "color", "role": "source photo blossom midtone" }
+  },
+  "border": { "medium": "2px", "thick": "3px" },
+  "radius": { "card": "14px", "button": "9px", "pill": "999px" },
+  "shadow": { "small": "2px 2px 0 #314539", "card": "5px 5px 0 #314539", "large": "8px 8px 0 #314539" },
+  "type": { "sans": "DM Sans, ui-sans-serif, system-ui, sans-serif", "display": "DM Serif Display, ui-serif, Georgia, serif", "mono": "DM Mono, ui-monospace, SFMono-Regular, Menlo, monospace" },
+  "space": { "1": "4px", "2": "8px", "3": "12px", "4": "16px", "5": "24px", "6": "32px", "7": "48px", "8": "72px", "9": "112px" },
+  "motion": { "ease": "cubic-bezier(.22, 1, .36, 1)", "fast": "180ms", "medium": "520ms" }
+}
