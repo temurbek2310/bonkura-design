@@ -10,6 +10,10 @@ A reusable design system derived from the two source photographs in this reposit
 - `bonkura-palette.svg` — editable visual color palette board.
 - `bonkura-tokens.json` — source-of-truth design tokens.
 - `bonkura-tokens.css` — CSS custom properties and responsive decoration utilities.
+- `GENERATED-ASSETS.md` — generated asset inventory, alpha/transparency checks and placement rules.
+- `bonkura-sakura-bonsai-hero.png` — generated hero direction that keeps the bonsai structure and replaces green foliage with sakura-pink blossoms.
+- `floral-corner.png`, `floral-sprig.png`, `floral-side.png`, `floral-garland.png`, `floral-bloom.png` — standalone transparent RGBA floral overlays.
+- `bonkura-botanical-orbit.svg` — lightweight scalable transparent botanical decoration.
 
 ## Visual direction
 
@@ -18,3 +22,5 @@ The reference-only direction is a warm editorial botanical system: paper cream s
 ## Reuse rules
 
 Use `--bonkura-forest` and `--bonkura-ink` for primary hierarchy, keep `--bonkura-sakura` for focal accents and actions, and use `--bonkura-blush` as a soft field rather than a full-page background. Decorative SVGs should sit behind content at 0.38–0.76 opacity. On mobile, keep the corner decoration and hide the side/bloom layers.
+
+This repository is intentionally design-only. It contains no app shell, authentication, router or API layer; consuming sites can import the tokens and generated assets without changing the original source photos or logo mark.
