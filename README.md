@@ -3,7 +3,7 @@
   <p><strong>A warm, photo-derived design system where bonsai structure meets sakura softness.</strong></p>
   <p>
     <a href="https://github.com/temurbek2310/bonkura-design"><img src="https://img.shields.io/badge/status-design--ready-3F5F45?style=flat-square" alt="Status: design ready" /></a>
-    <a href="https://github.com/temurbek2310/bonkura-design/tree/main"><img src="https://img.shields.io/badge/assets-11-D9849C?style=flat-square" alt="11 assets" /></a>
+    <a href="https://github.com/temurbek2310/bonkura-design/tree/futuristic-tech/assets/futuristic-tech"><img src="https://img.shields.io/badge/assets-19-D9849C?style=flat-square" alt="19 visual assets" /></a>
     <a href="https://github.com/temurbek2310/bonkura-design/blob/main/tokens/bonkura-tokens.json"><img src="https://img.shields.io/badge/tokens-JSON%20%2B%20CSS-8A674C?style=flat-square" alt="JSON and CSS tokens" /></a>
     <a href="https://github.com/temurbek2310/bonkura-design/commits/main"><img src="https://img.shields.io/github/last-commit/temurbek2310/bonkura-design?style=flat-square&color=71815D" alt="Last commit" /></a>
   </p>
@@ -42,6 +42,7 @@ The result is intentionally editorial rather than ornamental: decorative assets 
 | --- | --- | --- |
 | **Hero imagery** | `assets/hero/bonkura-sakura-bonsai-hero.png` | Open editorial artwork with generous negative space. |
 | **Decorative flora** | `assets/floral/*.png` | Transparent overlays for corners, edges, cards and section breaks. |
+| **Futuristic tech flora** | `assets/futuristic-tech/` | Sakura-pink bonsai branches with cyan/magenta circuit traces for responsive screen-edge placement. |
 | **System tokens** | `tokens/bonkura-tokens.json`, `tokens/bonkura-tokens.css` | Portable source-of-truth values for color, type, spacing, radius, shadow and motion. |
 | **Documentation** | `docs/GENERATED-ASSETS.md` | Transparency checks, intended use and placement rules for generated assets. |
 
@@ -103,6 +104,16 @@ The floral files are transparent layers, not content backgrounds. Place them beh
 - Use `assets/floral/floral-bloom.png` as a quiet focal detail, never as a logo replacement.
 - Preserve contrast: decorations should sit behind content at roughly `0.38–0.76` opacity.
 
+## Futuristic-tech branch pack
+
+The `assets/futuristic-tech/` module keeps the bonsai trunk and branch language, then shifts the canopy toward sakura pink with restrained neon circuitry. It includes a creative `Future Garden` hero composition plus top-left, top-right, bottom-left, bottom-right and vertical side-rail placements in both transparent PNG and SVG-overlay formats.
+
+<p align="center">
+  <img src="assets/futuristic-tech/hero/bonkura-future-garden-hero.png" alt="Futuristic Bonkura hero with neon sakura bonsai and holographic orbit" width="100%" />
+</p>
+
+See [`assets/futuristic-tech/README.md`](assets/futuristic-tech/README.md) for the position map, responsive CSS example and deterministic rebuild command.
+
 ## Source direction
 
 The original photographs remain in the repository as visual references. The generated directions reinterpret them rather than replacing the source material:
@@ -119,6 +130,7 @@ bonkura-design/
 ├── assets/
 │   ├── hero/                        # editorial hero artwork
 │   ├── floral/                      # transparent decorative overlays
+│   ├── futuristic-tech/             # responsive neon sakura branch pack
 │   └── references/                  # source photography
 ├── tokens/
 │   ├── bonkura-tokens.json          # design-token source of truth
