@@ -3,14 +3,14 @@
   <p><strong>A warm botanical design system evolving into a futuristic sakura-tech visual language.</strong></p>
   <p>
     <a href="https://github.com/temurbek2310/bonkura-design"><img src="https://img.shields.io/badge/status-design--ready-3F5F45?style=flat-square" alt="Status: design ready" /></a>
-    <a href="https://github.com/temurbek2310/bonkura-design/tree/main/assets"><img src="https://img.shields.io/badge/visual%20assets-21-D9849C?style=flat-square" alt="21 visual assets" /></a>
+    <a href="https://github.com/temurbek2310/bonkura-design/tree/main/assets"><img src="https://img.shields.io/badge/visual%20assets-19-D9849C?style=flat-square" alt="19 visual assets" /></a>
     <a href="https://github.com/temurbek2310/bonkura-design/tree/main/tokens"><img src="https://img.shields.io/badge/tokens-JSON%20%2B%20CSS-8A674C?style=flat-square" alt="JSON and CSS tokens" /></a>
     <a href="https://github.com/temurbek2310/bonkura-design/commits/main"><img src="https://img.shields.io/github/last-commit/temurbek2310/bonkura-design?style=flat-square&color=71815D" alt="Last commit" /></a>
   </p>
 </div>
 
 <p align="center">
-  <img src="assets/futuristic-tech/hero/bonkura-future-garden-hero.png" alt="Future Garden hero: a neon sakura bonsai inside a holographic botanical orbit" width="100%" />
+  <img src="assets/hero/bonkura-sakura-bonsai-hero.png" alt="Sakura bonsai hero artwork" width="100%" />
 </p>
 
 > **Bonkura in one line:** preserve the bonsai’s ancient structure, let sakura-pink foliage bloom, then connect it to a quiet futuristic interface.
@@ -19,7 +19,7 @@
 
 Bonkura is a reusable, design-only foundation derived from `assets/references/bonsai.jpg` and `assets/references/sakura.jpg`. The system starts with paper-cream surfaces, forest-green structure, sakura-pink accents, warm earth details, thick dark outlines and offset hard shadows. The latest `futuristic-tech` layer adds cyan/magenta circuitry without losing the original trunk and branch silhouette.
 
-The repository contains **21 visual assets**, a portable token system, placement documentation and a deterministic derivative build script. There is no app shell, router, authentication or API layer.
+The repository contains **19 visual assets**, a portable token system, placement documentation and a deterministic derivative build script. There is no app shell, router, authentication or API layer.
 
 ## Asset catalog
 
@@ -30,12 +30,10 @@ Every visual asset is listed below with its exact path and intended job.
 | Asset | Format | Intended use |
 | --- | --- | --- |
 | [`assets/hero/bonkura-sakura-bonsai-hero.png`](assets/hero/bonkura-sakura-bonsai-hero.png) | PNG, 2816 × 1584 | Editorial hero with generous negative space and sakura bonsai focus. |
-| [`assets/futuristic-tech/hero/bonkura-future-garden-hero.png`](assets/futuristic-tech/hero/bonkura-future-garden-hero.png) | PNG, 1600 × 900 | Ready-to-use futuristic hero with holographic orbit, reactive grid and interface traces. |
-| [`assets/futuristic-tech/hero/bonkura-future-garden-hero.svg`](assets/futuristic-tech/hero/bonkura-future-garden-hero.svg) | SVG source | Editable hero composition source; references the transparent master branch. |
 
 <p align="center">
   <img src="assets/hero/bonkura-sakura-bonsai-hero.png" alt="Classic sakura bonsai hero" width="49%" />
-  <img src="assets/futuristic-tech/hero/bonkura-future-garden-hero.png" alt="Futuristic Future Garden hero" width="49%" />
+  <img src="assets/futuristic-tech/branches/branch-top-left.png" alt="Futuristic sakura bonsai branch" width="49%" />
 </p>
 
 ### 2. Classic floral overlays
@@ -183,7 +181,6 @@ bonkura-design/
 │   ├── floral/                      # 5 transparent botanical overlays
 │   ├── futuristic-tech/
 │   │   ├── branches/                # 6 transparent branch PNGs
-│   │   ├── hero/                    # Future Garden SVG + PNG
 │   │   ├── svg/                     # 5 scalable branch overlays
 │   │   └── README.md                # pack-specific usage guide
 │   └── references/                  # bonsai.jpg + sakura.jpg
