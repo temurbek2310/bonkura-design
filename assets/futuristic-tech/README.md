@@ -2,6 +2,10 @@
 
 A responsive decorative asset set built from the Bonkura botanical language: the bonsai trunk and branch silhouette stay intact, while the canopy shifts into sakura-pink blossoms with restrained cyan/magenta technology traces.
 
+## Hero composition
+
+`hero/bonkura-future-garden-hero.svg` and its rendered PNG combine the generated master branch with a holographic botanical orbit, reactive grid, cyan/magenta interface traces and a calm left-side safe area for hero copy. The SVG is the editable source; the PNG is the ready-to-use 1600 × 900 export.
+
 ## Position map
 
 | Asset | Best placement | Orientation |
@@ -12,6 +16,8 @@ A responsive decorative asset set built from the Bonkura botanical language: the
 | `branches/branch-bottom-right.png` | Footer, lower-right section edge | Mirrored lower-left composition |
 | `branches/branch-side-rail.png` | Tall side rail or tablet edge | Vertical branch rail |
 | `branches/branch-master.png` | Source master for future variants | Original generated composition |
+| `hero/bonkura-future-garden-hero.svg` | Hero background / landing page | Editable composition source |
+| `hero/bonkura-future-garden-hero.png` | Hero background / social preview | 1600 × 900 rendered export |
 
 Each PNG is RGBA with a transparent background. The SVG files in `svg/` wrap the corresponding PNG with lightweight vector circuit traces and luminous nodes, making them convenient as scalable placement overlays.
 

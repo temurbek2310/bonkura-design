@@ -106,7 +106,11 @@ The floral files are transparent layers, not content backgrounds. Place them beh
 
 ## Futuristic-tech branch pack
 
-The `assets/futuristic-tech/` module keeps the bonsai trunk and branch language, then shifts the canopy toward sakura pink with restrained neon circuitry. It includes top-left, top-right, bottom-left, bottom-right and vertical side-rail placements in both transparent PNG and SVG-overlay formats.
+The `assets/futuristic-tech/` module keeps the bonsai trunk and branch language, then shifts the canopy toward sakura pink with restrained neon circuitry. It includes a creative `Future Garden` hero composition plus top-left, top-right, bottom-left, bottom-right and vertical side-rail placements in both transparent PNG and SVG-overlay formats.
+
+<p align="center">
+  <img src="assets/futuristic-tech/hero/bonkura-future-garden-hero.png" alt="Futuristic Bonkura hero with neon sakura bonsai and holographic orbit" width="100%" />
+</p>
 
 See [`assets/futuristic-tech/README.md`](assets/futuristic-tech/README.md) for the position map, responsive CSS example and deterministic rebuild command.
 
