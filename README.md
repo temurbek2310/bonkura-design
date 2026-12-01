@@ -1,5 +1,11 @@
 # Bonkura Botanical System
 
+[![Design only](https://img.shields.io/badge/scope-design--only-3F5F45.svg)](./README.md)
+[![Asset library](https://img.shields.io/badge/type-asset%20library-D9849C.svg)](./GENERATED-ASSETS.md)
+[![Transparent PNGs](https://img.shields.io/badge/transparent%20PNGs-5-F1C5D0.svg)](./GENERATED-ASSETS.md)
+[![SVG assets](https://img.shields.io/badge/SVG%20assets-3-8A674C.svg)](./README.md#brand-and-system-svgs)
+[![Pull request](https://img.shields.io/badge/PR-%231-24362C.svg)](https://github.com/temurbek2310/bonkura-design/pull/1)
+
 Bonkura is a reusable, design-only botanical direction derived from the two original source photographs in this repository: [`bonsai.jpg`](./bonsai.jpg) and [`sakura.jpg`](./sakura.jpg). The system keeps the bonsai's sculptural trunk and forest-green botanical structure as the anchor, then introduces sakura-pink blossoms as a controlled editorial accent.
 
 The visual language is warm retro-botanical rather than ornamental: cream paper surfaces, forest and moss greens, sakura pink, warm earth details, dark ink outlines, subtle grain, and restrained offset shadows. The generated floral assets are intended to be composited around real content, never used to compete with navigation, forms, or typography.
