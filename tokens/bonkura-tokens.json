@@ -1,6 +1,6 @@
 {
   "name": "Bonkura Botanical System",
-  "source": "bonsai.jpg + sakura.jpg",
+  "source": "assets/references/bonsai.jpg + assets/references/sakura.jpg",
   "referenceInfluence": "Warm editorial botanical UI; reference-only inspiration from flora-design",
   "color": {
     "canvas": { "value": "#F3EEE6", "type": "color", "role": "warm cream canvas" },
