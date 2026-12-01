@@ -1,6 +1,6 @@
 # Generated Bonkura assets
 
-These assets extend the photo-derived Bonkura botanical system using `bonsai.jpg` and `sakura.jpg` as visual references. The bonsai silhouette remains the structural anchor; sakura pink replaces the original green canopy in the generated hero direction.
+These assets extend the photo-derived Bonkura botanical system using `bonsai.jpg` and `sakura.jpg` as visual references. The repository keeps the generated hero and transparent floral overlays as the active asset set. The bonsai silhouette remains the structural anchor; sakura pink replaces the original green canopy in the generated hero direction.
 
 | File | Format | Intended use | Transparency |
 |---|---|---|---|
@@ -18,4 +18,4 @@ Use decorative assets behind content with `pointer-events: none`, `aria-hidden="
 
 ## Palette and source protection
 
-The generated assets use the existing Bonkura palette: cream canvas `#F3EEE6`, paper `#FFF9F2`, forest `#3F5F45`, moss `#71815D`, sakura `#D9849C`, blush `#F1C5D0`, earth `#8A674C`, and ink `#24362C`. Original photographs, logo mark, palette board, and existing botanical pattern remain unchanged.
+The generated assets use the existing Bonkura palette: cream canvas `#F3EEE6`, paper `#FFF9F2`, forest `#3F5F45`, moss `#71815D`, sakura `#D9849C`, blush `#F1C5D0`, earth `#8A674C`, and ink `#24362C`. Original photographs and generated floral assets remain unchanged.

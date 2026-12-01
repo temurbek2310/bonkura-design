@@ -1,10 +1,9 @@
 <div align="center">
-  <img src="bonkura-mark.svg" alt="Bonkura botanical mark" width="112" />
   <h1>Bonkura Botanical System</h1>
   <p><strong>A warm, photo-derived design system where bonsai structure meets sakura softness.</strong></p>
   <p>
     <a href="https://github.com/temurbek2310/bonkura-design"><img src="https://img.shields.io/badge/status-design--ready-3F5F45?style=flat-square" alt="Status: design ready" /></a>
-    <a href="https://github.com/temurbek2310/bonkura-design/tree/main"><img src="https://img.shields.io/badge/assets-15-D9849C?style=flat-square" alt="15 assets" /></a>
+    <a href="https://github.com/temurbek2310/bonkura-design/tree/main"><img src="https://img.shields.io/badge/assets-11-D9849C?style=flat-square" alt="11 assets" /></a>
     <a href="https://github.com/temurbek2310/bonkura-design/blob/main/bonkura-tokens.json"><img src="https://img.shields.io/badge/tokens-JSON%20%2B%20CSS-8A674C?style=flat-square" alt="JSON and CSS tokens" /></a>
     <a href="https://github.com/temurbek2310/bonkura-design/commits/main"><img src="https://img.shields.io/github/last-commit/temurbek2310/bonkura-design?style=flat-square&color=71815D" alt="Last commit" /></a>
   </p>
@@ -27,12 +26,12 @@ The result is intentionally editorial rather than ornamental: decorative assets 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="bonkura-botanical-blend.png" alt="Botanical blend showing a bonsai with pink blossoms" width="100%" />
-      <br /><sub><strong>Botanical blend</strong><br />The balanced, photographic direction.</sub>
+      <img src="bonkura-sakura-bonsai-hero.png" alt="Sakura bonsai hero artwork" width="100%" />
+      <br /><sub><strong>Sakura bonsai hero</strong><br />The open editorial direction.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="bonkura-palette.svg" alt="Bonkura botanical color palette" width="100%" />
-      <br /><sub><strong>Palette board</strong><br />The visual source of truth for color.</sub>
+      <img src="floral-garland.png" alt="Transparent floral garland asset" width="100%" />
+      <br /><sub><strong>Floral overlays</strong><br />Transparent accents for framing content.</sub>
     </td>
   </tr>
 </table>
@@ -41,17 +40,14 @@ The result is intentionally editorial rather than ornamental: decorative assets 
 
 | Layer | Files | Why it exists |
 | --- | --- | --- |
-| **Identity** | `bonkura-mark.svg` | A scalable mark combining a leaf gesture with a sakura bloom. |
-| **Hero imagery** | `bonkura-sakura-bonsai-hero.png`, `bonkura-botanical-blend.png` | Two expressive directions: open editorial space and centered botanical focus. |
+| **Hero imagery** | `bonkura-sakura-bonsai-hero.png` | Open editorial artwork with generous negative space. |
 | **Decorative flora** | `floral-corner.png`, `floral-garland.png`, `floral-side.png`, `floral-sprig.png`, `floral-bloom.png` | Transparent overlays for corners, edges, cards and section breaks. |
-| **Pattern** | `bonkura-botanical-pattern.svg` | A lightweight repeatable texture for backgrounds and dividers. |
 | **System tokens** | `bonkura-tokens.json`, `bonkura-tokens.css` | Portable source-of-truth values for color, type, spacing, radius, shadow and motion. |
 | **Documentation** | `GENERATED-ASSETS.md` | Transparency checks, intended use and placement rules for generated assets. |
 
 ## Palette, distilled
 
 <p align="center">
-  <img src="bonkura-palette.svg" alt="Bonkura palette board with ink, forest, sakura, blush and earth swatches" width="92%" />
 </p>
 
 | Role | Token | Value |
@@ -123,9 +119,6 @@ The original photographs remain in the repository as visual references. The gene
 
 ```text
 bonkura-design/
-├── bonkura-mark.svg                 # identity mark
-├── bonkura-botanical-pattern.svg    # repeatable botanical texture
-├── bonkura-palette.svg              # editable palette board
 ├── bonkura-*-hero.png               # hero directions
 ├── floral-*.png                     # transparent decorative overlays
 ├── bonkura-tokens.json              # design-token source of truth
